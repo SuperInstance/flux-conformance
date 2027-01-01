@@ -1,0 +1,230 @@
+{
+  "capture_method": "Flux::OPCODES.map { |code, (m, c, f)| { 'code' => code, 'mne... (live read of the installed artifact)",
+  "codes_distinct": 36,
+  "entry_count": 36,
+  "gem": "flux-asm",
+  "gem_version": "0.1.0",
+  "installed_path": "/home/caseydigennaro/flux-conformance-work/gems-fa010/gems/flux-asm-0.1.0",
+  "kind": "target opcode table capture",
+  "ops": [
+    {
+      "category": "core",
+      "code": 0,
+      "format": ".",
+      "mnemonic": "NOP"
+    },
+    {
+      "category": "core",
+      "code": 1,
+      "format": "RRR",
+      "mnemonic": "IAdd"
+    },
+    {
+      "category": "core",
+      "code": 2,
+      "format": "RRR",
+      "mnemonic": "ISub"
+    },
+    {
+      "category": "core",
+      "code": 3,
+      "format": "RRR",
+      "mnemonic": "IMul"
+    },
+    {
+      "category": "core",
+      "code": 4,
+      "format": "RRR",
+      "mnemonic": "IDiv"
+    },
+    {
+      "category": "core",
+      "code": 5,
+      "format": "RRR",
+      "mnemonic": "IRem"
+    },
+    {
+      "category": "core",
+      "code": 6,
+      "format": "RR",
+      "mnemonic": "INeg"
+    },
+    {
+      "category": "core",
+      "code": 7,
+      "format": "RR",
+      "mnemonic": "IAbs"
+    },
+    {
+      "category": "logic",
+      "code": 16,
+      "format": "RRR",
+      "mnemonic": "IAnd"
+    },
+    {
+      "category": "logic",
+      "code": 17,
+      "format": "RRR",
+      "mnemonic": "IOr"
+    },
+    {
+      "category": "logic",
+      "code": 18,
+      "format": "RRR",
+      "mnemonic": "IXor"
+    },
+    {
+      "category": "logic",
+      "code": 19,
+      "format": "RR",
+      "mnemonic": "INot"
+    },
+    {
+      "category": "logic",
+      "code": 20,
+      "format": "RRR",
+      "mnemonic": "ISHL"
+    },
+    {
+      "category": "logic",
+      "code": 21,
+      "format": "RRR",
+      "mnemonic": "ISHR"
+    },
+    {
+      "category": "logic",
+      "code": 22,
+      "format": "RRR",
+      "mnemonic": "ISAR"
+    },
+    {
+      "category": "compare",
+      "code": 32,
+      "format": "RRR",
+      "mnemonic": "ICmp"
+    },
+    {
+      "category": "compare",
+      "code": 33,
+      "format": "RRR",
+      "mnemonic": "ICmpGT"
+    },
+    {
+      "category": "compare",
+      "code": 34,
+      "format": "RRR",
+      "mnemonic": "ICmpGE"
+    },
+    {
+      "category": "compare",
+      "code": 35,
+      "format": "RRR",
+      "mnemonic": "ICmpEQ"
+    },
+    {
+      "category": "compare",
+      "code": 36,
+      "format": "RRR",
+      "mnemonic": "ICmpNE"
+    },
+    {
+      "category": "branch",
+      "code": 37,
+      "format": "BR",
+      "mnemonic": "Jmp"
+    },
+    {
+      "category": "branch",
+      "code": 38,
+      "format": "BRR",
+      "mnemonic": "Jnz"
+    },
+    {
+      "category": "branch",
+      "code": 39,
+      "format": "BRR",
+      "mnemonic": "Jz"
+    },
+    {
+      "category": "move",
+      "code": 48,
+      "format": "RRR",
+      "mnemonic": "Mov"
+    },
+    {
+      "category": "move",
+      "code": 49,
+      "format": "RI",
+      "mnemonic": "MOVI"
+    },
+    {
+      "category": "move",
+      "code": 50,
+      "format": "RFI",
+      "mnemonic": "MOVF"
+    },
+    {
+      "category": "mem",
+      "code": 64,
+      "format": "RRA",
+      "mnemonic": "MEM.load"
+    },
+    {
+      "category": "mem",
+      "code": 65,
+      "format": "RRA",
+      "mnemonic": "MEM.store"
+    },
+    {
+      "category": "mem",
+      "code": 66,
+      "format": "RRR",
+      "mnemonic": "MEM.copy"
+    },
+    {
+      "category": "control",
+      "code": 80,
+      "format": "CALL",
+      "mnemonic": "CALL"
+    },
+    {
+      "category": "control",
+      "code": 81,
+      "format": ".",
+      "mnemonic": "RET"
+    },
+    {
+      "category": "control",
+      "code": 82,
+      "format": ".",
+      "mnemonic": "SYNC.fork"
+    },
+    {
+      "category": "control",
+      "code": 83,
+      "format": ".",
+      "mnemonic": "SYNC.yield"
+    },
+    {
+      "category": "io",
+      "code": 96,
+      "format": "RR",
+      "mnemonic": "IO.pulse"
+    },
+    {
+      "category": "io",
+      "code": 97,
+      "format": "RR",
+      "mnemonic": "IO.poll"
+    },
+    {
+      "category": "a2a",
+      "code": 98,
+      "format": "RI",
+      "mnemonic": "HANDSAKE"
+    }
+  ],
+  "profile_label": "v3_legacy",
+  "status": "as published - this is the table the artifact actually ships",
+  "target": "flux_asm_0_1_0"
+}

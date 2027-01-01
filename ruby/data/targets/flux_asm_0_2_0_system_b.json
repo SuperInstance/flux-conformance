@@ -1,0 +1,1550 @@
+{
+  "capture_method": "Flux::ISA_PROFILES[:system_b][:ops].map { |code, (m, c, f)| ... (live read of the installed artifact)",
+  "codes_distinct": 256,
+  "entry_count": 256,
+  "gem": "flux-asm",
+  "gem_version": "0.2.0",
+  "installed_path": "/home/caseydigennaro/flux-conformance-work/gems-fa020/gems/flux-asm-0.2.0",
+  "kind": "target opcode table capture",
+  "ops": [
+    {
+      "category": "system",
+      "code": 0,
+      "format": "A",
+      "mnemonic": "HALT"
+    },
+    {
+      "category": "system",
+      "code": 1,
+      "format": "A",
+      "mnemonic": "NOP"
+    },
+    {
+      "category": "system",
+      "code": 2,
+      "format": "A",
+      "mnemonic": "RET"
+    },
+    {
+      "category": "system",
+      "code": 3,
+      "format": "A",
+      "mnemonic": "IRET"
+    },
+    {
+      "category": "debug",
+      "code": 4,
+      "format": "A",
+      "mnemonic": "BRK"
+    },
+    {
+      "category": "system",
+      "code": 5,
+      "format": "A",
+      "mnemonic": "WFI"
+    },
+    {
+      "category": "system",
+      "code": 6,
+      "format": "A",
+      "mnemonic": "RESET"
+    },
+    {
+      "category": "system",
+      "code": 7,
+      "format": "A",
+      "mnemonic": "SYN"
+    },
+    {
+      "category": "arithmetic",
+      "code": 8,
+      "format": "B",
+      "mnemonic": "INC"
+    },
+    {
+      "category": "arithmetic",
+      "code": 9,
+      "format": "B",
+      "mnemonic": "DEC"
+    },
+    {
+      "category": "arithmetic",
+      "code": 10,
+      "format": "B",
+      "mnemonic": "NOT"
+    },
+    {
+      "category": "arithmetic",
+      "code": 11,
+      "format": "B",
+      "mnemonic": "NEG"
+    },
+    {
+      "category": "stack",
+      "code": 12,
+      "format": "B",
+      "mnemonic": "PUSH"
+    },
+    {
+      "category": "stack",
+      "code": 13,
+      "format": "B",
+      "mnemonic": "POP"
+    },
+    {
+      "category": "confidence",
+      "code": 14,
+      "format": "B",
+      "mnemonic": "CONF_LD"
+    },
+    {
+      "category": "confidence",
+      "code": 15,
+      "format": "B",
+      "mnemonic": "CONF_ST"
+    },
+    {
+      "category": "system",
+      "code": 16,
+      "format": "C",
+      "mnemonic": "SYS"
+    },
+    {
+      "category": "system",
+      "code": 17,
+      "format": "C",
+      "mnemonic": "TRAP"
+    },
+    {
+      "category": "debug",
+      "code": 18,
+      "format": "C",
+      "mnemonic": "DBG"
+    },
+    {
+      "category": "system",
+      "code": 19,
+      "format": "C",
+      "mnemonic": "CLF"
+    },
+    {
+      "category": "concurrency",
+      "code": 20,
+      "format": "C",
+      "mnemonic": "SEMA"
+    },
+    {
+      "category": "concurrency",
+      "code": 21,
+      "format": "C",
+      "mnemonic": "YIELD"
+    },
+    {
+      "category": "system",
+      "code": 22,
+      "format": "C",
+      "mnemonic": "CACHE"
+    },
+    {
+      "category": "confidence",
+      "code": 23,
+      "format": "C",
+      "mnemonic": "STRIPCF"
+    },
+    {
+      "category": "move",
+      "code": 24,
+      "format": "D",
+      "mnemonic": "MOVI"
+    },
+    {
+      "category": "arithmetic",
+      "code": 25,
+      "format": "D",
+      "mnemonic": "ADDI"
+    },
+    {
+      "category": "arithmetic",
+      "code": 26,
+      "format": "D",
+      "mnemonic": "SUBI"
+    },
+    {
+      "category": "logic",
+      "code": 27,
+      "format": "D",
+      "mnemonic": "ANDI"
+    },
+    {
+      "category": "logic",
+      "code": 28,
+      "format": "D",
+      "mnemonic": "ORI"
+    },
+    {
+      "category": "logic",
+      "code": 29,
+      "format": "D",
+      "mnemonic": "XORI"
+    },
+    {
+      "category": "shift",
+      "code": 30,
+      "format": "D",
+      "mnemonic": "SHLI"
+    },
+    {
+      "category": "shift",
+      "code": 31,
+      "format": "D",
+      "mnemonic": "SHRI"
+    },
+    {
+      "category": "arithmetic",
+      "code": 32,
+      "format": "E",
+      "mnemonic": "ADD"
+    },
+    {
+      "category": "arithmetic",
+      "code": 33,
+      "format": "E",
+      "mnemonic": "SUB"
+    },
+    {
+      "category": "arithmetic",
+      "code": 34,
+      "format": "E",
+      "mnemonic": "MUL"
+    },
+    {
+      "category": "arithmetic",
+      "code": 35,
+      "format": "E",
+      "mnemonic": "DIV"
+    },
+    {
+      "category": "arithmetic",
+      "code": 36,
+      "format": "E",
+      "mnemonic": "MOD"
+    },
+    {
+      "category": "logic",
+      "code": 37,
+      "format": "E",
+      "mnemonic": "AND"
+    },
+    {
+      "category": "logic",
+      "code": 38,
+      "format": "E",
+      "mnemonic": "OR"
+    },
+    {
+      "category": "logic",
+      "code": 39,
+      "format": "E",
+      "mnemonic": "XOR"
+    },
+    {
+      "category": "shift",
+      "code": 40,
+      "format": "E",
+      "mnemonic": "SHL"
+    },
+    {
+      "category": "shift",
+      "code": 41,
+      "format": "E",
+      "mnemonic": "SHR"
+    },
+    {
+      "category": "arithmetic",
+      "code": 42,
+      "format": "E",
+      "mnemonic": "MIN"
+    },
+    {
+      "category": "arithmetic",
+      "code": 43,
+      "format": "E",
+      "mnemonic": "MAX"
+    },
+    {
+      "category": "compare",
+      "code": 44,
+      "format": "E",
+      "mnemonic": "CMP_EQ"
+    },
+    {
+      "category": "compare",
+      "code": 45,
+      "format": "E",
+      "mnemonic": "CMP_LT"
+    },
+    {
+      "category": "compare",
+      "code": 46,
+      "format": "E",
+      "mnemonic": "CMP_GT"
+    },
+    {
+      "category": "compare",
+      "code": 47,
+      "format": "E",
+      "mnemonic": "CMP_NE"
+    },
+    {
+      "category": "float",
+      "code": 48,
+      "format": "E",
+      "mnemonic": "FADD"
+    },
+    {
+      "category": "float",
+      "code": 49,
+      "format": "E",
+      "mnemonic": "FSUB"
+    },
+    {
+      "category": "float",
+      "code": 50,
+      "format": "E",
+      "mnemonic": "FMUL"
+    },
+    {
+      "category": "float",
+      "code": 51,
+      "format": "E",
+      "mnemonic": "FDIV"
+    },
+    {
+      "category": "float",
+      "code": 52,
+      "format": "E",
+      "mnemonic": "FMIN"
+    },
+    {
+      "category": "float",
+      "code": 53,
+      "format": "E",
+      "mnemonic": "FMAX"
+    },
+    {
+      "category": "convert",
+      "code": 54,
+      "format": "E",
+      "mnemonic": "FTOI"
+    },
+    {
+      "category": "convert",
+      "code": 55,
+      "format": "E",
+      "mnemonic": "ITOF"
+    },
+    {
+      "category": "memory",
+      "code": 56,
+      "format": "E",
+      "mnemonic": "LOAD"
+    },
+    {
+      "category": "memory",
+      "code": 57,
+      "format": "E",
+      "mnemonic": "STORE"
+    },
+    {
+      "category": "move",
+      "code": 58,
+      "format": "E",
+      "mnemonic": "MOV"
+    },
+    {
+      "category": "move",
+      "code": 59,
+      "format": "E",
+      "mnemonic": "SWP"
+    },
+    {
+      "category": "control",
+      "code": 60,
+      "format": "F",
+      "mnemonic": "JZ"
+    },
+    {
+      "category": "control",
+      "code": 61,
+      "format": "F",
+      "mnemonic": "JNZ"
+    },
+    {
+      "category": "control",
+      "code": 62,
+      "format": "F",
+      "mnemonic": "JLT"
+    },
+    {
+      "category": "control",
+      "code": 63,
+      "format": "F",
+      "mnemonic": "JGT"
+    },
+    {
+      "category": "move",
+      "code": 64,
+      "format": "F",
+      "mnemonic": "MOVI16"
+    },
+    {
+      "category": "arithmetic",
+      "code": 65,
+      "format": "F",
+      "mnemonic": "ADDI16"
+    },
+    {
+      "category": "arithmetic",
+      "code": 66,
+      "format": "F",
+      "mnemonic": "SUBI16"
+    },
+    {
+      "category": "control",
+      "code": 67,
+      "format": "F",
+      "mnemonic": "JMP"
+    },
+    {
+      "category": "control",
+      "code": 68,
+      "format": "F",
+      "mnemonic": "JAL"
+    },
+    {
+      "category": "control",
+      "code": 69,
+      "format": "F",
+      "mnemonic": "CALL"
+    },
+    {
+      "category": "control",
+      "code": 70,
+      "format": "F",
+      "mnemonic": "LOOP"
+    },
+    {
+      "category": "control",
+      "code": 71,
+      "format": "F",
+      "mnemonic": "SELECT"
+    },
+    {
+      "category": "memory",
+      "code": 72,
+      "format": "G",
+      "mnemonic": "LOADOFF"
+    },
+    {
+      "category": "memory",
+      "code": 73,
+      "format": "G",
+      "mnemonic": "STOREOF"
+    },
+    {
+      "category": "memory",
+      "code": 74,
+      "format": "G",
+      "mnemonic": "LOADI"
+    },
+    {
+      "category": "memory",
+      "code": 75,
+      "format": "G",
+      "mnemonic": "STOREI"
+    },
+    {
+      "category": "stack",
+      "code": 76,
+      "format": "G",
+      "mnemonic": "ENTER"
+    },
+    {
+      "category": "stack",
+      "code": 77,
+      "format": "G",
+      "mnemonic": "LEAVE"
+    },
+    {
+      "category": "memory",
+      "code": 78,
+      "format": "G",
+      "mnemonic": "COPY"
+    },
+    {
+      "category": "memory",
+      "code": 79,
+      "format": "G",
+      "mnemonic": "FILL"
+    },
+    {
+      "category": "a2a",
+      "code": 80,
+      "format": "E",
+      "mnemonic": "TELL"
+    },
+    {
+      "category": "a2a",
+      "code": 81,
+      "format": "E",
+      "mnemonic": "ASK"
+    },
+    {
+      "category": "a2a",
+      "code": 82,
+      "format": "E",
+      "mnemonic": "DELEG"
+    },
+    {
+      "category": "a2a",
+      "code": 83,
+      "format": "E",
+      "mnemonic": "BCAST"
+    },
+    {
+      "category": "a2a",
+      "code": 84,
+      "format": "E",
+      "mnemonic": "ACCEPT"
+    },
+    {
+      "category": "a2a",
+      "code": 85,
+      "format": "E",
+      "mnemonic": "DECLINE"
+    },
+    {
+      "category": "a2a",
+      "code": 86,
+      "format": "E",
+      "mnemonic": "REPORT"
+    },
+    {
+      "category": "a2a",
+      "code": 87,
+      "format": "E",
+      "mnemonic": "MERGE"
+    },
+    {
+      "category": "a2a",
+      "code": 88,
+      "format": "E",
+      "mnemonic": "FORK"
+    },
+    {
+      "category": "a2a",
+      "code": 89,
+      "format": "E",
+      "mnemonic": "JOIN"
+    },
+    {
+      "category": "a2a",
+      "code": 90,
+      "format": "E",
+      "mnemonic": "SIGNAL"
+    },
+    {
+      "category": "a2a",
+      "code": 91,
+      "format": "E",
+      "mnemonic": "AWAIT"
+    },
+    {
+      "category": "a2a",
+      "code": 92,
+      "format": "E",
+      "mnemonic": "TRUST"
+    },
+    {
+      "category": "a2a",
+      "code": 93,
+      "format": "E",
+      "mnemonic": "DISCOV"
+    },
+    {
+      "category": "a2a",
+      "code": 94,
+      "format": "E",
+      "mnemonic": "STATUS"
+    },
+    {
+      "category": "a2a",
+      "code": 95,
+      "format": "E",
+      "mnemonic": "HEARTBT"
+    },
+    {
+      "category": "confidence",
+      "code": 96,
+      "format": "E",
+      "mnemonic": "C_ADD"
+    },
+    {
+      "category": "confidence",
+      "code": 97,
+      "format": "E",
+      "mnemonic": "C_SUB"
+    },
+    {
+      "category": "confidence",
+      "code": 98,
+      "format": "E",
+      "mnemonic": "C_MUL"
+    },
+    {
+      "category": "confidence",
+      "code": 99,
+      "format": "E",
+      "mnemonic": "C_DIV"
+    },
+    {
+      "category": "confidence",
+      "code": 100,
+      "format": "E",
+      "mnemonic": "C_FADD"
+    },
+    {
+      "category": "confidence",
+      "code": 101,
+      "format": "E",
+      "mnemonic": "C_FSUB"
+    },
+    {
+      "category": "confidence",
+      "code": 102,
+      "format": "E",
+      "mnemonic": "C_FMUL"
+    },
+    {
+      "category": "confidence",
+      "code": 103,
+      "format": "E",
+      "mnemonic": "C_FDIV"
+    },
+    {
+      "category": "confidence",
+      "code": 104,
+      "format": "E",
+      "mnemonic": "C_MERGE"
+    },
+    {
+      "category": "confidence",
+      "code": 105,
+      "format": "D",
+      "mnemonic": "C_THRESH"
+    },
+    {
+      "category": "confidence",
+      "code": 106,
+      "format": "E",
+      "mnemonic": "C_BOOST"
+    },
+    {
+      "category": "confidence",
+      "code": 107,
+      "format": "E",
+      "mnemonic": "C_DECAY"
+    },
+    {
+      "category": "confidence",
+      "code": 108,
+      "format": "E",
+      "mnemonic": "C_SOURCE"
+    },
+    {
+      "category": "confidence",
+      "code": 109,
+      "format": "E",
+      "mnemonic": "C_CALIB"
+    },
+    {
+      "category": "confidence",
+      "code": 110,
+      "format": "E",
+      "mnemonic": "C_EXPLY"
+    },
+    {
+      "category": "confidence",
+      "code": 111,
+      "format": "E",
+      "mnemonic": "C_VOTE"
+    },
+    {
+      "category": "viewpoint",
+      "code": 112,
+      "format": "E",
+      "mnemonic": "V_EVID"
+    },
+    {
+      "category": "viewpoint",
+      "code": 113,
+      "format": "E",
+      "mnemonic": "V_EPIST"
+    },
+    {
+      "category": "viewpoint",
+      "code": 114,
+      "format": "E",
+      "mnemonic": "V_MIR"
+    },
+    {
+      "category": "viewpoint",
+      "code": 115,
+      "format": "E",
+      "mnemonic": "V_NEG"
+    },
+    {
+      "category": "viewpoint",
+      "code": 116,
+      "format": "E",
+      "mnemonic": "V_TENSE"
+    },
+    {
+      "category": "viewpoint",
+      "code": 117,
+      "format": "E",
+      "mnemonic": "V_ASPEC"
+    },
+    {
+      "category": "viewpoint",
+      "code": 118,
+      "format": "E",
+      "mnemonic": "V_MODAL"
+    },
+    {
+      "category": "viewpoint",
+      "code": 119,
+      "format": "E",
+      "mnemonic": "V_POLIT"
+    },
+    {
+      "category": "viewpoint",
+      "code": 120,
+      "format": "E",
+      "mnemonic": "V_HONOR"
+    },
+    {
+      "category": "viewpoint",
+      "code": 121,
+      "format": "E",
+      "mnemonic": "V_TOPIC"
+    },
+    {
+      "category": "viewpoint",
+      "code": 122,
+      "format": "E",
+      "mnemonic": "V_FOCUS"
+    },
+    {
+      "category": "viewpoint",
+      "code": 123,
+      "format": "E",
+      "mnemonic": "V_CASE"
+    },
+    {
+      "category": "viewpoint",
+      "code": 124,
+      "format": "E",
+      "mnemonic": "V_AGREE"
+    },
+    {
+      "category": "viewpoint",
+      "code": 125,
+      "format": "E",
+      "mnemonic": "V_CLASS"
+    },
+    {
+      "category": "viewpoint",
+      "code": 126,
+      "format": "E",
+      "mnemonic": "V_INFL"
+    },
+    {
+      "category": "viewpoint",
+      "code": 127,
+      "format": "E",
+      "mnemonic": "V_PRAGMA"
+    },
+    {
+      "category": "sensor",
+      "code": 128,
+      "format": "E",
+      "mnemonic": "SENSE"
+    },
+    {
+      "category": "sensor",
+      "code": 129,
+      "format": "E",
+      "mnemonic": "ACTUATE"
+    },
+    {
+      "category": "sensor",
+      "code": 130,
+      "format": "E",
+      "mnemonic": "SAMPLE"
+    },
+    {
+      "category": "sensor",
+      "code": 131,
+      "format": "E",
+      "mnemonic": "ENERGY"
+    },
+    {
+      "category": "sensor",
+      "code": 132,
+      "format": "E",
+      "mnemonic": "TEMP"
+    },
+    {
+      "category": "sensor",
+      "code": 133,
+      "format": "E",
+      "mnemonic": "GPS"
+    },
+    {
+      "category": "sensor",
+      "code": 134,
+      "format": "E",
+      "mnemonic": "ACCEL"
+    },
+    {
+      "category": "sensor",
+      "code": 135,
+      "format": "E",
+      "mnemonic": "DEPTH"
+    },
+    {
+      "category": "sensor",
+      "code": 136,
+      "format": "E",
+      "mnemonic": "CAMCAP"
+    },
+    {
+      "category": "sensor",
+      "code": 137,
+      "format": "E",
+      "mnemonic": "CAMDET"
+    },
+    {
+      "category": "sensor",
+      "code": 138,
+      "format": "E",
+      "mnemonic": "PWM"
+    },
+    {
+      "category": "sensor",
+      "code": 139,
+      "format": "E",
+      "mnemonic": "GPIO"
+    },
+    {
+      "category": "sensor",
+      "code": 140,
+      "format": "E",
+      "mnemonic": "I2C"
+    },
+    {
+      "category": "sensor",
+      "code": 141,
+      "format": "E",
+      "mnemonic": "SPI"
+    },
+    {
+      "category": "sensor",
+      "code": 142,
+      "format": "E",
+      "mnemonic": "UART"
+    },
+    {
+      "category": "sensor",
+      "code": 143,
+      "format": "E",
+      "mnemonic": "CANBUS"
+    },
+    {
+      "category": "math",
+      "code": 144,
+      "format": "E",
+      "mnemonic": "ABS"
+    },
+    {
+      "category": "math",
+      "code": 145,
+      "format": "E",
+      "mnemonic": "SIGN"
+    },
+    {
+      "category": "math",
+      "code": 146,
+      "format": "E",
+      "mnemonic": "SQRT"
+    },
+    {
+      "category": "math",
+      "code": 147,
+      "format": "E",
+      "mnemonic": "POW"
+    },
+    {
+      "category": "math",
+      "code": 148,
+      "format": "E",
+      "mnemonic": "LOG2"
+    },
+    {
+      "category": "math",
+      "code": 149,
+      "format": "E",
+      "mnemonic": "CLZ"
+    },
+    {
+      "category": "math",
+      "code": 150,
+      "format": "E",
+      "mnemonic": "CTZ"
+    },
+    {
+      "category": "math",
+      "code": 151,
+      "format": "E",
+      "mnemonic": "POPCNT"
+    },
+    {
+      "category": "crypto",
+      "code": 152,
+      "format": "E",
+      "mnemonic": "CRC32"
+    },
+    {
+      "category": "crypto",
+      "code": 153,
+      "format": "E",
+      "mnemonic": "SHA256"
+    },
+    {
+      "category": "math",
+      "code": 154,
+      "format": "E",
+      "mnemonic": "RND"
+    },
+    {
+      "category": "math",
+      "code": 155,
+      "format": "E",
+      "mnemonic": "SEED"
+    },
+    {
+      "category": "float",
+      "code": 156,
+      "format": "E",
+      "mnemonic": "FMOD"
+    },
+    {
+      "category": "float",
+      "code": 157,
+      "format": "E",
+      "mnemonic": "FSQRT"
+    },
+    {
+      "category": "float",
+      "code": 158,
+      "format": "E",
+      "mnemonic": "FSIN"
+    },
+    {
+      "category": "float",
+      "code": 159,
+      "format": "E",
+      "mnemonic": "FCOS"
+    },
+    {
+      "category": "collection",
+      "code": 160,
+      "format": "D",
+      "mnemonic": "LEN"
+    },
+    {
+      "category": "collection",
+      "code": 161,
+      "format": "E",
+      "mnemonic": "CONCAT"
+    },
+    {
+      "category": "collection",
+      "code": 162,
+      "format": "E",
+      "mnemonic": "AT"
+    },
+    {
+      "category": "collection",
+      "code": 163,
+      "format": "E",
+      "mnemonic": "SETAT"
+    },
+    {
+      "category": "collection",
+      "code": 164,
+      "format": "G",
+      "mnemonic": "SLICE"
+    },
+    {
+      "category": "collection",
+      "code": 165,
+      "format": "E",
+      "mnemonic": "REDUCE"
+    },
+    {
+      "category": "collection",
+      "code": 166,
+      "format": "E",
+      "mnemonic": "MAP"
+    },
+    {
+      "category": "collection",
+      "code": 167,
+      "format": "E",
+      "mnemonic": "FILTER"
+    },
+    {
+      "category": "collection",
+      "code": 168,
+      "format": "E",
+      "mnemonic": "SORT"
+    },
+    {
+      "category": "collection",
+      "code": 169,
+      "format": "E",
+      "mnemonic": "FIND"
+    },
+    {
+      "category": "crypto",
+      "code": 170,
+      "format": "E",
+      "mnemonic": "HASH"
+    },
+    {
+      "category": "crypto",
+      "code": 171,
+      "format": "E",
+      "mnemonic": "HMAC"
+    },
+    {
+      "category": "crypto",
+      "code": 172,
+      "format": "E",
+      "mnemonic": "VERIFY"
+    },
+    {
+      "category": "crypto",
+      "code": 173,
+      "format": "E",
+      "mnemonic": "ENCRYPT"
+    },
+    {
+      "category": "crypto",
+      "code": 174,
+      "format": "E",
+      "mnemonic": "DECRYPT"
+    },
+    {
+      "category": "crypto",
+      "code": 175,
+      "format": "E",
+      "mnemonic": "KEYGEN"
+    },
+    {
+      "category": "vector",
+      "code": 176,
+      "format": "E",
+      "mnemonic": "VLOAD"
+    },
+    {
+      "category": "vector",
+      "code": 177,
+      "format": "E",
+      "mnemonic": "VSTORE"
+    },
+    {
+      "category": "vector",
+      "code": 178,
+      "format": "E",
+      "mnemonic": "VADD"
+    },
+    {
+      "category": "vector",
+      "code": 179,
+      "format": "E",
+      "mnemonic": "VMUL"
+    },
+    {
+      "category": "vector",
+      "code": 180,
+      "format": "E",
+      "mnemonic": "VDOT"
+    },
+    {
+      "category": "vector",
+      "code": 181,
+      "format": "E",
+      "mnemonic": "VNORM"
+    },
+    {
+      "category": "vector",
+      "code": 182,
+      "format": "E",
+      "mnemonic": "VSCALE"
+    },
+    {
+      "category": "vector",
+      "code": 183,
+      "format": "E",
+      "mnemonic": "VMAXP"
+    },
+    {
+      "category": "vector",
+      "code": 184,
+      "format": "E",
+      "mnemonic": "VMINP"
+    },
+    {
+      "category": "vector",
+      "code": 185,
+      "format": "E",
+      "mnemonic": "VREDUCE"
+    },
+    {
+      "category": "vector",
+      "code": 186,
+      "format": "E",
+      "mnemonic": "VGATHER"
+    },
+    {
+      "category": "vector",
+      "code": 187,
+      "format": "E",
+      "mnemonic": "VSCATTER"
+    },
+    {
+      "category": "vector",
+      "code": 188,
+      "format": "E",
+      "mnemonic": "VSHUF"
+    },
+    {
+      "category": "vector",
+      "code": 189,
+      "format": "E",
+      "mnemonic": "VMERGE"
+    },
+    {
+      "category": "vector",
+      "code": 190,
+      "format": "E",
+      "mnemonic": "VCONF"
+    },
+    {
+      "category": "vector",
+      "code": 191,
+      "format": "E",
+      "mnemonic": "VSELECT"
+    },
+    {
+      "category": "tensor",
+      "code": 192,
+      "format": "E",
+      "mnemonic": "TMATMUL"
+    },
+    {
+      "category": "tensor",
+      "code": 193,
+      "format": "E",
+      "mnemonic": "TCONV"
+    },
+    {
+      "category": "tensor",
+      "code": 194,
+      "format": "E",
+      "mnemonic": "TPOOL"
+    },
+    {
+      "category": "tensor",
+      "code": 195,
+      "format": "E",
+      "mnemonic": "TRELU"
+    },
+    {
+      "category": "tensor",
+      "code": 196,
+      "format": "E",
+      "mnemonic": "TSIGM"
+    },
+    {
+      "category": "tensor",
+      "code": 197,
+      "format": "E",
+      "mnemonic": "TSOFT"
+    },
+    {
+      "category": "tensor",
+      "code": 198,
+      "format": "E",
+      "mnemonic": "TLOSS"
+    },
+    {
+      "category": "tensor",
+      "code": 199,
+      "format": "E",
+      "mnemonic": "TGRAD"
+    },
+    {
+      "category": "tensor",
+      "code": 200,
+      "format": "E",
+      "mnemonic": "TUPDATE"
+    },
+    {
+      "category": "tensor",
+      "code": 201,
+      "format": "E",
+      "mnemonic": "TADAM"
+    },
+    {
+      "category": "tensor",
+      "code": 202,
+      "format": "E",
+      "mnemonic": "TEMBED"
+    },
+    {
+      "category": "tensor",
+      "code": 203,
+      "format": "E",
+      "mnemonic": "TATTN"
+    },
+    {
+      "category": "tensor",
+      "code": 204,
+      "format": "E",
+      "mnemonic": "TSAMPLE"
+    },
+    {
+      "category": "tensor",
+      "code": 205,
+      "format": "E",
+      "mnemonic": "TTOKEN"
+    },
+    {
+      "category": "tensor",
+      "code": 206,
+      "format": "E",
+      "mnemonic": "TDETOK"
+    },
+    {
+      "category": "tensor",
+      "code": 207,
+      "format": "E",
+      "mnemonic": "TQUANT"
+    },
+    {
+      "category": "memory",
+      "code": 208,
+      "format": "G",
+      "mnemonic": "DMA_CPY"
+    },
+    {
+      "category": "memory",
+      "code": 209,
+      "format": "G",
+      "mnemonic": "DMA_SET"
+    },
+    {
+      "category": "memory",
+      "code": 210,
+      "format": "G",
+      "mnemonic": "MMIO_R"
+    },
+    {
+      "category": "memory",
+      "code": 211,
+      "format": "G",
+      "mnemonic": "MMIO_W"
+    },
+    {
+      "category": "memory",
+      "code": 212,
+      "format": "G",
+      "mnemonic": "ATOMIC"
+    },
+    {
+      "category": "memory",
+      "code": 213,
+      "format": "G",
+      "mnemonic": "CAS"
+    },
+    {
+      "category": "memory",
+      "code": 214,
+      "format": "G",
+      "mnemonic": "FENCE"
+    },
+    {
+      "category": "memory",
+      "code": 215,
+      "format": "G",
+      "mnemonic": "MALLOC"
+    },
+    {
+      "category": "memory",
+      "code": 216,
+      "format": "G",
+      "mnemonic": "FREE"
+    },
+    {
+      "category": "memory",
+      "code": 217,
+      "format": "G",
+      "mnemonic": "MPROT"
+    },
+    {
+      "category": "memory",
+      "code": 218,
+      "format": "G",
+      "mnemonic": "MCACHE"
+    },
+    {
+      "category": "memory",
+      "code": 219,
+      "format": "G",
+      "mnemonic": "GPU_LD"
+    },
+    {
+      "category": "memory",
+      "code": 220,
+      "format": "G",
+      "mnemonic": "GPU_ST"
+    },
+    {
+      "category": "compute",
+      "code": 221,
+      "format": "G",
+      "mnemonic": "GPU_EX"
+    },
+    {
+      "category": "compute",
+      "code": 222,
+      "format": "G",
+      "mnemonic": "GPU_SYNC"
+    },
+    {
+      "category": "reserved",
+      "code": 223,
+      "format": "G",
+      "mnemonic": "RESERVED_DF"
+    },
+    {
+      "category": "control",
+      "code": 224,
+      "format": "F",
+      "mnemonic": "JMPL"
+    },
+    {
+      "category": "control",
+      "code": 225,
+      "format": "F",
+      "mnemonic": "JALL"
+    },
+    {
+      "category": "control",
+      "code": 226,
+      "format": "F",
+      "mnemonic": "CALLL"
+    },
+    {
+      "category": "control",
+      "code": 227,
+      "format": "F",
+      "mnemonic": "TAIL"
+    },
+    {
+      "category": "control",
+      "code": 228,
+      "format": "F",
+      "mnemonic": "SWITCH"
+    },
+    {
+      "category": "control",
+      "code": 229,
+      "format": "F",
+      "mnemonic": "COYIELD"
+    },
+    {
+      "category": "control",
+      "code": 230,
+      "format": "F",
+      "mnemonic": "CORESUM"
+    },
+    {
+      "category": "system",
+      "code": 231,
+      "format": "F",
+      "mnemonic": "FAULT"
+    },
+    {
+      "category": "system",
+      "code": 232,
+      "format": "F",
+      "mnemonic": "HANDLER"
+    },
+    {
+      "category": "debug",
+      "code": 233,
+      "format": "F",
+      "mnemonic": "TRACE"
+    },
+    {
+      "category": "debug",
+      "code": 234,
+      "format": "F",
+      "mnemonic": "PROF_ON"
+    },
+    {
+      "category": "debug",
+      "code": 235,
+      "format": "F",
+      "mnemonic": "PROF_OFF"
+    },
+    {
+      "category": "debug",
+      "code": 236,
+      "format": "F",
+      "mnemonic": "WATCH"
+    },
+    {
+      "category": "reserved",
+      "code": 237,
+      "format": "F",
+      "mnemonic": "RESERVED_ED"
+    },
+    {
+      "category": "reserved",
+      "code": 238,
+      "format": "F",
+      "mnemonic": "RESERVED_EE"
+    },
+    {
+      "category": "reserved",
+      "code": 239,
+      "format": "F",
+      "mnemonic": "RESERVED_EF"
+    },
+    {
+      "category": "system",
+      "code": 240,
+      "format": "A",
+      "mnemonic": "HALT_ERR"
+    },
+    {
+      "category": "system",
+      "code": 241,
+      "format": "A",
+      "mnemonic": "REBOOT"
+    },
+    {
+      "category": "debug",
+      "code": 242,
+      "format": "A",
+      "mnemonic": "DUMP"
+    },
+    {
+      "category": "debug",
+      "code": 243,
+      "format": "A",
+      "mnemonic": "ASSERT"
+    },
+    {
+      "category": "system",
+      "code": 244,
+      "format": "A",
+      "mnemonic": "ID"
+    },
+    {
+      "category": "system",
+      "code": 245,
+      "format": "A",
+      "mnemonic": "VER"
+    },
+    {
+      "category": "system",
+      "code": 246,
+      "format": "A",
+      "mnemonic": "CLK"
+    },
+    {
+      "category": "system",
+      "code": 247,
+      "format": "A",
+      "mnemonic": "PCLK"
+    },
+    {
+      "category": "system",
+      "code": 248,
+      "format": "A",
+      "mnemonic": "WDOG"
+    },
+    {
+      "category": "system",
+      "code": 249,
+      "format": "A",
+      "mnemonic": "SLEEP"
+    },
+    {
+      "category": "reserved",
+      "code": 250,
+      "format": "A",
+      "mnemonic": "RESERVED_FA"
+    },
+    {
+      "category": "reserved",
+      "code": 251,
+      "format": "A",
+      "mnemonic": "RESERVED_FB"
+    },
+    {
+      "category": "reserved",
+      "code": 252,
+      "format": "A",
+      "mnemonic": "RESERVED_FC"
+    },
+    {
+      "category": "reserved",
+      "code": 253,
+      "format": "A",
+      "mnemonic": "RESERVED_FD"
+    },
+    {
+      "category": "reserved",
+      "code": 254,
+      "format": "A",
+      "mnemonic": "RESERVED_FE"
+    },
+    {
+      "category": "system",
+      "code": 255,
+      "format": "A",
+      "mnemonic": "ILLEGAL"
+    }
+  ],
+  "profile_label": "system_b",
+  "status": "as published - this is the table the artifact actually ships",
+  "target": "flux_asm_0_2_0_system_b"
+}

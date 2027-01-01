@@ -1,0 +1,540 @@
+{
+  "canonical": false,
+  "distinct_codes": 131,
+  "entry_count": 131,
+  "ops": [
+    {
+      "code": 0,
+      "mnemonic": "NOP"
+    },
+    {
+      "code": 1,
+      "mnemonic": "MOV"
+    },
+    {
+      "code": 2,
+      "mnemonic": "LOAD"
+    },
+    {
+      "code": 3,
+      "mnemonic": "STORE"
+    },
+    {
+      "code": 4,
+      "mnemonic": "JMP"
+    },
+    {
+      "code": 5,
+      "mnemonic": "JZ"
+    },
+    {
+      "code": 6,
+      "mnemonic": "JNZ"
+    },
+    {
+      "code": 7,
+      "mnemonic": "CALL"
+    },
+    {
+      "code": 8,
+      "mnemonic": "IADD"
+    },
+    {
+      "code": 9,
+      "mnemonic": "ISUB"
+    },
+    {
+      "code": 10,
+      "mnemonic": "IMUL"
+    },
+    {
+      "code": 11,
+      "mnemonic": "IDIV"
+    },
+    {
+      "code": 12,
+      "mnemonic": "IMOD"
+    },
+    {
+      "code": 13,
+      "mnemonic": "INEG"
+    },
+    {
+      "code": 14,
+      "mnemonic": "INC"
+    },
+    {
+      "code": 15,
+      "mnemonic": "DEC"
+    },
+    {
+      "code": 16,
+      "mnemonic": "IAND"
+    },
+    {
+      "code": 17,
+      "mnemonic": "IOR"
+    },
+    {
+      "code": 18,
+      "mnemonic": "IXOR"
+    },
+    {
+      "code": 19,
+      "mnemonic": "INOT"
+    },
+    {
+      "code": 20,
+      "mnemonic": "ISHL"
+    },
+    {
+      "code": 21,
+      "mnemonic": "ISHR"
+    },
+    {
+      "code": 22,
+      "mnemonic": "ROTL"
+    },
+    {
+      "code": 23,
+      "mnemonic": "ROTR"
+    },
+    {
+      "code": 24,
+      "mnemonic": "ICMP"
+    },
+    {
+      "code": 25,
+      "mnemonic": "IEQ"
+    },
+    {
+      "code": 26,
+      "mnemonic": "ILT"
+    },
+    {
+      "code": 27,
+      "mnemonic": "ILE"
+    },
+    {
+      "code": 28,
+      "mnemonic": "IGT"
+    },
+    {
+      "code": 29,
+      "mnemonic": "IGE"
+    },
+    {
+      "code": 30,
+      "mnemonic": "TEST"
+    },
+    {
+      "code": 31,
+      "mnemonic": "SETCC"
+    },
+    {
+      "code": 32,
+      "mnemonic": "PUSH"
+    },
+    {
+      "code": 33,
+      "mnemonic": "POP"
+    },
+    {
+      "code": 34,
+      "mnemonic": "DUP"
+    },
+    {
+      "code": 35,
+      "mnemonic": "SWAP"
+    },
+    {
+      "code": 36,
+      "mnemonic": "ROT"
+    },
+    {
+      "code": 37,
+      "mnemonic": "ENTER"
+    },
+    {
+      "code": 38,
+      "mnemonic": "LEAVE"
+    },
+    {
+      "code": 39,
+      "mnemonic": "ALLOCA"
+    },
+    {
+      "code": 40,
+      "mnemonic": "RET"
+    },
+    {
+      "code": 41,
+      "mnemonic": "CALL_IND"
+    },
+    {
+      "code": 42,
+      "mnemonic": "TAILCALL"
+    },
+    {
+      "code": 43,
+      "mnemonic": "MOVI"
+    },
+    {
+      "code": 44,
+      "mnemonic": "IREM"
+    },
+    {
+      "code": 45,
+      "mnemonic": "CMP"
+    },
+    {
+      "code": 46,
+      "mnemonic": "JE"
+    },
+    {
+      "code": 47,
+      "mnemonic": "JNE"
+    },
+    {
+      "code": 48,
+      "mnemonic": "REGION_CREATE"
+    },
+    {
+      "code": 49,
+      "mnemonic": "REGION_DESTROY"
+    },
+    {
+      "code": 50,
+      "mnemonic": "REGION_TRANSFER"
+    },
+    {
+      "code": 51,
+      "mnemonic": "MEMCOPY"
+    },
+    {
+      "code": 52,
+      "mnemonic": "MEMSET"
+    },
+    {
+      "code": 53,
+      "mnemonic": "MEMCMP"
+    },
+    {
+      "code": 54,
+      "mnemonic": "JL"
+    },
+    {
+      "code": 55,
+      "mnemonic": "JGE"
+    },
+    {
+      "code": 56,
+      "mnemonic": "CAST"
+    },
+    {
+      "code": 57,
+      "mnemonic": "BOX"
+    },
+    {
+      "code": 58,
+      "mnemonic": "UNBOX"
+    },
+    {
+      "code": 59,
+      "mnemonic": "CHECK_TYPE"
+    },
+    {
+      "code": 60,
+      "mnemonic": "CHECK_BOUNDS"
+    },
+    {
+      "code": 61,
+      "mnemonic": "CONF"
+    },
+    {
+      "code": 62,
+      "mnemonic": "MERGE"
+    },
+    {
+      "code": 63,
+      "mnemonic": "RESTORE"
+    },
+    {
+      "code": 64,
+      "mnemonic": "FADD"
+    },
+    {
+      "code": 65,
+      "mnemonic": "FSUB"
+    },
+    {
+      "code": 66,
+      "mnemonic": "FMUL"
+    },
+    {
+      "code": 67,
+      "mnemonic": "FDIV"
+    },
+    {
+      "code": 68,
+      "mnemonic": "FNEG"
+    },
+    {
+      "code": 69,
+      "mnemonic": "FABS"
+    },
+    {
+      "code": 70,
+      "mnemonic": "FMIN"
+    },
+    {
+      "code": 71,
+      "mnemonic": "FMAX"
+    },
+    {
+      "code": 72,
+      "mnemonic": "FEQ"
+    },
+    {
+      "code": 73,
+      "mnemonic": "FLT"
+    },
+    {
+      "code": 74,
+      "mnemonic": "FLE"
+    },
+    {
+      "code": 75,
+      "mnemonic": "FGT"
+    },
+    {
+      "code": 76,
+      "mnemonic": "FGE"
+    },
+    {
+      "code": 77,
+      "mnemonic": "JG"
+    },
+    {
+      "code": 78,
+      "mnemonic": "JLE"
+    },
+    {
+      "code": 79,
+      "mnemonic": "LOAD8"
+    },
+    {
+      "code": 80,
+      "mnemonic": "VLOAD"
+    },
+    {
+      "code": 81,
+      "mnemonic": "VSTORE"
+    },
+    {
+      "code": 82,
+      "mnemonic": "VADD"
+    },
+    {
+      "code": 83,
+      "mnemonic": "VSUB"
+    },
+    {
+      "code": 84,
+      "mnemonic": "VMUL"
+    },
+    {
+      "code": 85,
+      "mnemonic": "VDIV"
+    },
+    {
+      "code": 86,
+      "mnemonic": "VFMA"
+    },
+    {
+      "code": 87,
+      "mnemonic": "STORE8"
+    },
+    {
+      "code": 96,
+      "mnemonic": "TELL"
+    },
+    {
+      "code": 97,
+      "mnemonic": "ASK"
+    },
+    {
+      "code": 98,
+      "mnemonic": "DELEGATE"
+    },
+    {
+      "code": 99,
+      "mnemonic": "DELEGATE_RESULT"
+    },
+    {
+      "code": 100,
+      "mnemonic": "REPORT_STATUS"
+    },
+    {
+      "code": 101,
+      "mnemonic": "REQUEST_OVERRIDE"
+    },
+    {
+      "code": 102,
+      "mnemonic": "BROADCAST"
+    },
+    {
+      "code": 103,
+      "mnemonic": "REDUCE"
+    },
+    {
+      "code": 104,
+      "mnemonic": "DECLARE_INTENT"
+    },
+    {
+      "code": 105,
+      "mnemonic": "ASSERT_GOAL"
+    },
+    {
+      "code": 106,
+      "mnemonic": "VERIFY_OUTCOME"
+    },
+    {
+      "code": 107,
+      "mnemonic": "EXPLAIN_FAILURE"
+    },
+    {
+      "code": 108,
+      "mnemonic": "SET_PRIORITY"
+    },
+    {
+      "code": 112,
+      "mnemonic": "TRUST_CHECK"
+    },
+    {
+      "code": 113,
+      "mnemonic": "TRUST_UPDATE"
+    },
+    {
+      "code": 114,
+      "mnemonic": "TRUST_QUERY"
+    },
+    {
+      "code": 115,
+      "mnemonic": "REVOKE_TRUST"
+    },
+    {
+      "code": 116,
+      "mnemonic": "CAP_REQUIRE"
+    },
+    {
+      "code": 117,
+      "mnemonic": "CAP_REQUEST"
+    },
+    {
+      "code": 118,
+      "mnemonic": "CAP_GRANT"
+    },
+    {
+      "code": 119,
+      "mnemonic": "CAP_REVOKE"
+    },
+    {
+      "code": 120,
+      "mnemonic": "BARRIER"
+    },
+    {
+      "code": 121,
+      "mnemonic": "SYNC_CLOCK"
+    },
+    {
+      "code": 122,
+      "mnemonic": "FORMATION_UPDATE"
+    },
+    {
+      "code": 123,
+      "mnemonic": "EMERGENCY_STOP"
+    },
+    {
+      "code": 124,
+      "mnemonic": "EVOLVE"
+    },
+    {
+      "code": 125,
+      "mnemonic": "INSTINCT"
+    },
+    {
+      "code": 126,
+      "mnemonic": "WITNESS"
+    },
+    {
+      "code": 127,
+      "mnemonic": "SNAPSHOT"
+    },
+    {
+      "code": 128,
+      "mnemonic": "HALT"
+    },
+    {
+      "code": 129,
+      "mnemonic": "YIELD"
+    },
+    {
+      "code": 130,
+      "mnemonic": "RESOURCE_ACQUIRE"
+    },
+    {
+      "code": 131,
+      "mnemonic": "RESOURCE_RELEASE"
+    },
+    {
+      "code": 132,
+      "mnemonic": "DEBUG_BREAK"
+    },
+    {
+      "code": 176,
+      "mnemonic": "PHY_ABSORB"
+    },
+    {
+      "code": 177,
+      "mnemonic": "PHY_SCATTER"
+    },
+    {
+      "code": 178,
+      "mnemonic": "PHY_JERLOV"
+    },
+    {
+      "code": 179,
+      "mnemonic": "PHY_THERMO"
+    },
+    {
+      "code": 180,
+      "mnemonic": "PHY_SEABED"
+    },
+    {
+      "code": 181,
+      "mnemonic": "PHY_ATTEN"
+    },
+    {
+      "code": 182,
+      "mnemonic": "PHY_VISIB"
+    },
+    {
+      "code": 183,
+      "mnemonic": "PHY_SOUNDV"
+    },
+    {
+      "code": 184,
+      "mnemonic": "PHY_REFRAC"
+    }
+  ],
+  "profile": "system_a",
+  "provenance": {
+    "commit": "01a2963e35c48a470cdfff0fc6199c6cccc9155a",
+    "file": "src/flux/bytecode/opcodes.py",
+    "file_blob_sha1": "0cb134470109834cb0b30db053e2fbfd98d4f92d",
+    "repo": "https://github.com/SuperInstance/flux-runtime",
+    "symbol": "flux.bytecode.opcodes.Op"
+  },
+  "status": "legacy \u2014 preserved byte-for-byte per flux-runtime docs/RECONCILIATION.md (PR #28); Interpreter(isa=\"system_a\")"
+}
