@@ -3,6 +3,20 @@
 All notable changes to `flux-conformance`. This project follows a plain
 newest-first log; version numbers are SemVer.
 
+## 0.1.1
+
+### Fixed
+
+- `flux-conformance verdicts --verify` reported `DIFFERS` for **every deviating
+  target even when the verdict and the deviation counts were identical**: committed
+  receipts are JSON (string keys) while a live `Report` returns symbol keys, so the
+  comparison never matched. `Verdicts.normalize_deviations` normalizes both sides and
+  a regression test pins it. 0.1.0 is not yanked; this is a fix-forward.
+
+  Scope of the 0.1.0 defect: `verdicts --verify` only. The verdicts themselves,
+  `check`, the tiers, the committed receipts and the test suite were unaffected -
+  0.1.0's matrix reproduces byte-for-byte under 0.1.1.
+
 ## 0.1.0
 
 First release. The FLUX ISA dialect mess now has a neutral third implementation that

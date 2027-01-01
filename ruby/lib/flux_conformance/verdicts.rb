@@ -43,14 +43,19 @@ module FluxConformance
             { name: name, status: 'no-committed-receipt' }
           else
             report = Report.run(target: name, data_dir: data_dir)
-            same = report.verdict == prev['verdict'] && report.canonical_deviations == prev['canonical_deviations']
+            # Committed receipts are JSON (string keys); a live report uses symbols.
+            # Comparing them without normalizing made every deviating target report
+            # DIFFERS even when the counts were identical - fixed in 0.1.1.
+            now_dev = normalize_deviations(report.canonical_deviations)
+            prev_dev = normalize_deviations(prev['canonical_deviations'])
+            same = report.verdict == prev['verdict'] && now_dev == prev_dev
             {
               name: name,
               status: same ? 'reproduces' : 'DIFFERS',
               committed: prev['verdict'],
               now: report.verdict,
-              committed_deviations: prev['canonical_deviations'],
-              now_deviations: report.canonical_deviations,
+              committed_deviations: prev_dev,
+              now_deviations: now_dev,
               tiers_committed: prev['tiers'],
               counts: report.counts
             }
@@ -58,6 +63,13 @@ module FluxConformance
         rescue StandardError => e
           { name: name, status: 'error', error: "#{e.class}: #{e.message}" }
         end
+      end
+
+      # Deviation counts with string keys, so committed JSON and live reports compare.
+      def normalize_deviations(dev)
+        return nil if dev.nil?
+
+        dev.to_h { |k, v| [k.to_s, v] }
       end
 
       # Byte-stable text matrix for README/tests/report reuse (no timestamps).

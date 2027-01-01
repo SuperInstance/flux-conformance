@@ -155,6 +155,21 @@ class TestTargetsAndVerdicts < Minitest::Test
     assert_equal 'PASS', rep.verdict
   end
 
+  def test_verify_normalizes_deviation_key_types
+    # 0.1.0 compared symbol-keyed live counts against string-keyed JSON and reported
+    # DIFFERS for every deviating target. Pin the normalization so it cannot regress.
+    live = { renamed: 103, missing: 153, extra: 0 }
+    committed = { 'renamed' => 103, 'missing' => 153, 'extra' => 0 }
+    assert_equal committed, FluxConformance::Verdicts.normalize_deviations(live)
+    assert_equal committed, FluxConformance::Verdicts.normalize_deviations(committed)
+    assert_nil FluxConformance::Verdicts.normalize_deviations(nil)
+  end
+
+  def test_committed_receipt_matches_this_gem_version
+    assert_equal FluxConformance::VERSION, verdicts['gem_version'],
+                 'committed receipts are regenerated with every release'
+  end
+
   def test_live_arbiter_report_is_deterministic_in_shape
     a = FluxConformance::Report.run(target: 'arbiter-self').to_h(include_results: false)
     b = FluxConformance::Report.run(target: 'arbiter-self').to_h(include_results: false)

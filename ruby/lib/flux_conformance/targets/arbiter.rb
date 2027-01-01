@@ -37,7 +37,7 @@ module FluxConformance
 
           Target.new(
             name: NAME,
-            summary: 'flux-conformance 0.1.0 - pinned canonical tables + this gem\'s own encoder/VM (the third implementation)',
+            summary: "flux-conformance #{FluxConformance::VERSION} - pinned canonical tables + this gem's own encoder/VM (the third implementation)",
             dialect: 'system_b (canonical, per flux-runtime RECONCILIATION PR #28)',
             profile: 'system_b',
             declared_profile: 'system_b',

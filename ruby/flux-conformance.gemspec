@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name = 'flux-conformance'
-  s.version = '0.1.0'
+  s.version = '0.1.1'
   s.summary = 'Neutral Ruby arbiter for FLUX ISA dialect conformance: pinned canonical tables, committed goldens, witnessed deviations'
   s.description = <<~DESC
     Independent conformance arbiter for the FLUX bytecode ISA dialects.
