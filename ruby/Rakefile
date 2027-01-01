@@ -1,0 +1,29 @@
+require "rake/testtask"
+
+Rake::TestTask.new(:test) do |t|
+  t.libs << "lib" << "test"
+  t.test_files = FileList["test/**/test_*.rb"]
+  t.warning = false
+end
+
+desc "Re-derive every data/ file from its pinned upstream source (needs clones; FLUXRT/FLUXASM/SIFRT env or defaults)"
+task :regenerate do
+  sh "scripts/regenerate_all.sh"
+end
+
+desc "Prove every data/ file is byte-reproducible (two runs, cmp) and matches its manifest pin"
+task :determinism do
+  sh "scripts/determinism_check.sh"
+end
+
+desc "Rebuild committed goldens from the Python oracle (build-time cross-validation only)"
+task :goldens do
+  sh "scripts/make_goldens.py #{ENV['FLUXRT'] || File.expand_path('../flux-runtime', __dir__)}"
+end
+
+desc "Recompute verdicts for every available target and write data/receipts/verdicts.json"
+task :verdicts do
+  sh "ruby scripts/make_verdicts.rb"
+end
+
+task default: :test

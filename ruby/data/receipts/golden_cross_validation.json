@@ -1,0 +1,31 @@
+{
+  "gem_version": "0.1.0",
+  "kind": "golden cross-validation receipt",
+  "method": "the arbiter re-encodes every probe program from its pinned tables and re-executes the committed bytes on its own VM, then compares against the states the flux-runtime oracle recorded at build time",
+  "profiles": [
+    {
+      "bytes_reproduced": 4,
+      "goldens_sha256": "852a8cdd3172813a4b0d708f197a244c59e3cadcd735dbc806d0c7beb6a90ffd",
+      "oracle_agreement_recorded": true,
+      "probes": 4,
+      "problems": [
+
+      ],
+      "profile": "system_a",
+      "states_reproduced": 4
+    },
+    {
+      "bytes_reproduced": 12,
+      "goldens_sha256": "319e3de144255ace5b5241b7c3b48d09c9e4d3735eabafdee93eb1d9d861683d",
+      "oracle_agreement_recorded": true,
+      "probes": 12,
+      "problems": [
+
+      ],
+      "profile": "system_b",
+      "states_reproduced": 12
+    }
+  ],
+  "python_at_check_time": false,
+  "verdict": "AGREE"
+}

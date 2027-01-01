@@ -1,0 +1,231 @@
+{
+  "canonical": false,
+  "entry_count": 36,
+  "ops": [
+    {
+      "code": 0,
+      "mnemonic": "NOP",
+      "category": "core",
+      "format": "."
+    },
+    {
+      "code": 1,
+      "mnemonic": "IAdd",
+      "category": "core",
+      "format": "RRR"
+    },
+    {
+      "code": 2,
+      "mnemonic": "ISub",
+      "category": "core",
+      "format": "RRR"
+    },
+    {
+      "code": 3,
+      "mnemonic": "IMul",
+      "category": "core",
+      "format": "RRR"
+    },
+    {
+      "code": 4,
+      "mnemonic": "IDiv",
+      "category": "core",
+      "format": "RRR"
+    },
+    {
+      "code": 5,
+      "mnemonic": "IRem",
+      "category": "core",
+      "format": "RRR"
+    },
+    {
+      "code": 6,
+      "mnemonic": "INeg",
+      "category": "core",
+      "format": "RR"
+    },
+    {
+      "code": 7,
+      "mnemonic": "IAbs",
+      "category": "core",
+      "format": "RR"
+    },
+    {
+      "code": 16,
+      "mnemonic": "IAnd",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 17,
+      "mnemonic": "IOr",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 18,
+      "mnemonic": "IXor",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 19,
+      "mnemonic": "INot",
+      "category": "logic",
+      "format": "RR"
+    },
+    {
+      "code": 20,
+      "mnemonic": "ISHL",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 21,
+      "mnemonic": "ISHR",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 22,
+      "mnemonic": "ISAR",
+      "category": "logic",
+      "format": "RRR"
+    },
+    {
+      "code": 32,
+      "mnemonic": "ICmp",
+      "category": "compare",
+      "format": "RRR"
+    },
+    {
+      "code": 33,
+      "mnemonic": "ICmpGT",
+      "category": "compare",
+      "format": "RRR"
+    },
+    {
+      "code": 34,
+      "mnemonic": "ICmpGE",
+      "category": "compare",
+      "format": "RRR"
+    },
+    {
+      "code": 35,
+      "mnemonic": "ICmpEQ",
+      "category": "compare",
+      "format": "RRR"
+    },
+    {
+      "code": 36,
+      "mnemonic": "ICmpNE",
+      "category": "compare",
+      "format": "RRR"
+    },
+    {
+      "code": 37,
+      "mnemonic": "Jmp",
+      "category": "branch",
+      "format": "BR"
+    },
+    {
+      "code": 38,
+      "mnemonic": "Jnz",
+      "category": "branch",
+      "format": "BRR"
+    },
+    {
+      "code": 39,
+      "mnemonic": "Jz",
+      "category": "branch",
+      "format": "BRR"
+    },
+    {
+      "code": 48,
+      "mnemonic": "Mov",
+      "category": "move",
+      "format": "RRR"
+    },
+    {
+      "code": 49,
+      "mnemonic": "MOVI",
+      "category": "move",
+      "format": "RI"
+    },
+    {
+      "code": 50,
+      "mnemonic": "MOVF",
+      "category": "move",
+      "format": "RFI"
+    },
+    {
+      "code": 64,
+      "mnemonic": "MEM.load",
+      "category": "mem",
+      "format": "RRA"
+    },
+    {
+      "code": 65,
+      "mnemonic": "MEM.store",
+      "category": "mem",
+      "format": "RRA"
+    },
+    {
+      "code": 66,
+      "mnemonic": "MEM.copy",
+      "category": "mem",
+      "format": "RRR"
+    },
+    {
+      "code": 80,
+      "mnemonic": "CALL",
+      "category": "control",
+      "format": "CALL"
+    },
+    {
+      "code": 81,
+      "mnemonic": "RET",
+      "category": "control",
+      "format": "."
+    },
+    {
+      "code": 82,
+      "mnemonic": "SYNC.fork",
+      "category": "control",
+      "format": "."
+    },
+    {
+      "code": 83,
+      "mnemonic": "SYNC.yield",
+      "category": "control",
+      "format": "."
+    },
+    {
+      "code": 96,
+      "mnemonic": "IO.pulse",
+      "category": "io",
+      "format": "RR"
+    },
+    {
+      "code": 97,
+      "mnemonic": "IO.poll",
+      "category": "io",
+      "format": "RR"
+    },
+    {
+      "code": 98,
+      "mnemonic": "HANDSAKE",
+      "category": "a2a",
+      "format": "RI"
+    }
+  ],
+  "profile": "v3_legacy",
+  "provenance": {
+    "repo": "https://github.com/SuperInstance/flux-asm-ruby",
+    "commit": "93e6c8b87a857ae4484a6a66bbcab5026f7097b1",
+    "file": "lib/flux-asm/opcodes.rb",
+    "file_blob_sha1": "57528d39e47d359dec7487fd62994fbbd9e05804",
+    "symbol": "Flux::OPCODES (flux-asm 0.1.0)"
+  },
+  "status": "NON-CANONICAL third dialect shipped as flux-asm 0.1.0 (\"FLUX ISA v3.0\"). Matches neither flux-runtime System A nor canonical System B. Bytes only execute on this gem's own reference VM; kept for continuity with flux-asm 0.1.0 artifacts."
+}

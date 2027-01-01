@@ -1,0 +1,147 @@
+{
+  "canonical_basis": "System B per flux-runtime docs/RECONCILIATION.md (PR #28, COMPLETE): \"System B (unified) is now the default; System A preserved\"",
+  "canonical_profile": "system_b",
+  "file_count": 11,
+  "files": [
+    {
+      "bytes": 3320,
+      "declared_provenance": {
+        "gem_version": "0.1.0",
+        "generator": "scripts/make_fixture.rb",
+        "receipt_reference": "flux-asm 0.2.0 lane: v3_harm_receipt (23 downloads of the affected gem within an hour of publication)"
+      },
+      "generator": "scripts/make_fixture.rb",
+      "path": "fixtures/v3_harm.json",
+      "role": "harm-fixture",
+      "sha256": "b6e90d97fd89aae04427998178e594340f99ac5c80514e3fa2714224e6790b5f",
+      "source": "the 12 bytes flux-asm 0.1.0 emitted for MOVI/IAdd/RET, re-witnessed on the arbiter VM and the oracle"
+    },
+    {
+      "bytes": 14413,
+      "declared_provenance": {
+        "arbiter_gem_version": "0.1.0",
+        "bytes_encoder": "FluxConformance::Encoder over data/tables (the arbiter's own)",
+        "expectation_source": "flux-runtime Interpreter, cross-validated against the arbiter VM",
+        "note": "Python ran at BUILD time only, to cross-validate these expectations. flux-conformance check never invokes Python: it recomputes expectations from its pinned tables and compares them with this file.",
+        "oracle_commit": "01a2963e35c48a470cdfff0fc6199c6cccc9155a",
+        "oracle_file": "src/flux/vm/interpreter.py",
+        "oracle_repo": "https://github.com/SuperInstance/flux-runtime"
+      },
+      "generator": "scripts/make_goldens.py",
+      "path": "goldens/system_a_probes.json",
+      "role": "build-time-goldens",
+      "sha256": "852a8cdd3172813a4b0d708f197a244c59e3cadcd735dbc806d0c7beb6a90ffd",
+      "source": "arbiter-encoded probe bytes executed on flux-runtime Interpreter(isa=\"system_a\"), cross-validated against the arbiter VM"
+    },
+    {
+      "bytes": 42340,
+      "declared_provenance": {
+        "arbiter_gem_version": "0.1.0",
+        "bytes_encoder": "FluxConformance::Encoder over data/tables (the arbiter's own)",
+        "expectation_source": "flux-runtime Interpreter, cross-validated against the arbiter VM",
+        "note": "Python ran at BUILD time only, to cross-validate these expectations. flux-conformance check never invokes Python: it recomputes expectations from its pinned tables and compares them with this file.",
+        "oracle_commit": "01a2963e35c48a470cdfff0fc6199c6cccc9155a",
+        "oracle_file": "src/flux/vm/interpreter.py",
+        "oracle_repo": "https://github.com/SuperInstance/flux-runtime"
+      },
+      "generator": "scripts/make_goldens.py",
+      "path": "goldens/system_b_probes.json",
+      "role": "build-time-goldens",
+      "sha256": "319e3de144255ace5b5241b7c3b48d09c9e4d3735eabafdee93eb1d9d861683d",
+      "source": "arbiter-encoded probe bytes executed on flux-runtime Interpreter(isa=\"unified\"), cross-validated against the arbiter VM"
+    },
+    {
+      "bytes": 928,
+      "generator": "scripts/cross_validate_goldens.rb",
+      "path": "receipts/golden_cross_validation.json",
+      "role": "cross-validation-receipt",
+      "sha256": "7781f12b843d68424f518cede2df511c21f5b44fd21389f7f312734705655130",
+      "source": "scripts/cross_validate_goldens.rb: the arbiter VM re-derives every committed golden"
+    },
+    {
+      "bytes": 23471,
+      "generator": "scripts/make_verdicts.rb",
+      "path": "receipts/verdicts.json",
+      "role": "verdict-receipt",
+      "sha256": "959ef82267be57bf8a373ee62bdef14adfe3cc353dc443269fb78fee66fc294f",
+      "source": "live conformance runs for every target available on the build box"
+    },
+    {
+      "bytes": 8217,
+      "declared_provenance": {
+        "commit": "01a2963e35c48a470cdfff0fc6199c6cccc9155a",
+        "file": "src/flux/bytecode/opcodes.py",
+        "file_blob_sha1": "0cb134470109834cb0b30db053e2fbfd98d4f92d",
+        "repo": "https://github.com/SuperInstance/flux-runtime",
+        "symbol": "flux.bytecode.opcodes.Op"
+      },
+      "generator": "scripts/dump_system_a.py",
+      "path": "tables/system_a.json",
+      "role": "legacy-isa-table",
+      "sha256": "54c305bf7973588356f318e4ef9a6729fa1aa9270b9a0f0806614e4f20d1de90",
+      "source": "flux-runtime src/flux/bytecode/opcodes.py Op IntEnum (preserved byte-for-byte behind isa=\"system_a\")"
+    },
+    {
+      "bytes": 68729,
+      "declared_provenance": {
+        "commit": "01a2963e35c48a470cdfff0fc6199c6cccc9155a",
+        "file": "src/flux/bytecode/isa_unified.py",
+        "file_blob_sha1": "c262d4d067a470697ba3a7f8490b07b7778cf3f8",
+        "repo": "https://github.com/SuperInstance/flux-runtime",
+        "symbol": "flux.bytecode.isa_unified.build_unified_isa()"
+      },
+      "generator": "scripts/dump_system_b.py",
+      "path": "tables/system_b.json",
+      "role": "canonical-isa-table",
+      "sha256": "feb79ef587df7ace38c4d2d754d22168c57b53846f39739ccfeeeff5ca3ed790",
+      "source": "flux-runtime src/flux/bytecode/isa_unified.py build_unified_isa() (docs/RECONCILIATION.md PR #28: System B canonical)"
+    },
+    {
+      "bytes": 4460,
+      "declared_provenance": {
+        "commit": "93e6c8b87a857ae4484a6a66bbcab5026f7097b1",
+        "file": "lib/flux-asm/opcodes.rb",
+        "file_blob_sha1": "57528d39e47d359dec7487fd62994fbbd9e05804",
+        "repo": "https://github.com/SuperInstance/flux-asm-ruby",
+        "symbol": "Flux::OPCODES (flux-asm 0.1.0)"
+      },
+      "generator": "scripts/dump_v3_legacy.rb",
+      "path": "tables/v3_legacy.json",
+      "role": "non-canonical-dialect-table",
+      "sha256": "41327b637f6c81678a5283bf128e38036cd71717fa42a8eeee42142d8032025b",
+      "source": "flux-asm 0.1.0 lib/flux-asm/opcodes.rb at 93e6c8b (the published third dialect)"
+    },
+    {
+      "bytes": 4335,
+      "generator": "scripts/capture_targets.rb",
+      "path": "targets/flux_asm_0_1_0.json",
+      "role": "target-table-capture",
+      "sha256": "2cac4935a903b54551888e9516f57d5c6f81e520133f57fbdbb446449c09364b",
+      "source": "installed flux-asm 0.1.0, Flux::OPCODES"
+    },
+    {
+      "bytes": 28016,
+      "generator": "scripts/capture_targets.rb",
+      "path": "targets/flux_asm_0_2_0_system_b.json",
+      "role": "target-table-capture",
+      "sha256": "de4bc309d5df5f44aad0db994b0c03e16bc5bf35bd0f735bbb39e0f685646765",
+      "source": "installed flux-asm 0.2.0, ISA_PROFILES[:system_b]"
+    },
+    {
+      "bytes": 6481,
+      "generator": "scripts/capture_targets.rb",
+      "path": "targets/superinstance_flux_runtime_1_0_0.json",
+      "role": "target-table-capture (flagship negative)",
+      "sha256": "20826f4d71cce76d9442cffe215ba57f2999d40fa9bc588266fcc1635ef6ee51",
+      "source": "installed superinstance-flux-runtime 1.0.0, Flux::OpcodeRegistry::OPCODE_CLASSES"
+    }
+  ],
+  "gem_version": "0.1.2",
+  "kind": "flux-conformance data manifest",
+  "upstream_pins": {
+    "ecosystem agreement": "the three table dumps carry the same sha256 the flux-asm 0.2.0 lane pinned, so both gems regenerate from one definition of the truth",
+    "flux-asm 0.1.0 table": "93e6c8b87a857ae4484a6a66bbcab5026f7097b1 (tree the published 0.1.0 was built from)",
+    "flux-runtime": "01a2963e35c48a470cdfff0fc6199c6cccc9155a (main; source of the canonical table dump)"
+  },
+  "verify": "ruby -Ilib -e 'require \"flux_conformance\"; p FluxConformance::Manifest.instance.verify.map { |r| r[:ok] }'"
+}

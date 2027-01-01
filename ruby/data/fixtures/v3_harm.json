@@ -1,0 +1,204 @@
+{
+  "arbiter_observation": {
+    "system_b": {
+      "cycles": 3,
+      "error": null,
+      "flags": {
+        "carry": false,
+        "overflow": false,
+        "sign": false,
+        "zero": false
+      },
+      "fp": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        65536,
+        0,
+        0,
+        0,
+        0
+      ],
+      "halted": true,
+      "pc": 6,
+      "sp": 65536
+    },
+    "v3_legacy": {
+      "gp": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "halted": true,
+      "pc": 8,
+      "witnessed_on": "flux-asm 0.2.0 VM (isa: :v3_legacy)"
+    }
+  },
+  "bytes_hex": "31 00 05 00 01 00 00 00 51 00 00 00",
+  "decoding": {
+    "canonical_system_b": [
+      "FSUB",
+      "NOP",
+      "HALT"
+    ],
+    "v3_legacy": [
+      "MOVI",
+      "IAdd",
+      "RET"
+    ]
+  },
+  "expectations": {
+    "system_b": {
+      "error": null,
+      "gp_zero_except_sp": true,
+      "halted": true
+    },
+    "v3_legacy": {
+      "error": null,
+      "gp": {
+        "0": 10
+      },
+      "halted": true
+    }
+  },
+  "id": "v3_harm",
+  "intent": "flux-asm 0.1.0 intended MOVI R0,5 / IAdd R0,R0,R0 / RET -> 10; canonical System B reads the same bytes as FSUB / NOP / HALT and stops with every register zero and no error raised",
+  "kind": "harm fixture (witnessed negative)",
+  "oracle_note": "the Python oracle executed the same bytes at build time and agrees with the arbiter VM",
+  "oracle_observation": {
+    "cycles": 3,
+    "error": null,
+    "flags": {
+      "carry": false,
+      "overflow": false,
+      "sign": false,
+      "zero": false
+    },
+    "fp": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gp": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65536,
+      0,
+      0,
+      0,
+      0
+    ],
+    "halted": true,
+    "pc": 6,
+    "sp": 65536
+  },
+  "origin": {
+    "bytes_hex": "31 00 05 00 01 00 00 00 51 00 00 00",
+    "claims": "flux-asm 0.1.0 assembled MOVI R0,5 / IAdd R0,R0,R0 / RET",
+    "witnessed_from": [
+      {
+        "bytes_hex": "",
+        "gem": "flux-asm 0.2.0",
+        "profile": "system_b"
+      }
+    ]
+  },
+  "provenance": {
+    "gem_version": "0.1.0",
+    "generator": "scripts/make_fixture.rb",
+    "receipt_reference": "flux-asm 0.2.0 lane: v3_harm_receipt (23 downloads of the affected gem within an hour of publication)"
+  }
+}

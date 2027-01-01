@@ -1,0 +1,426 @@
+{
+  "capture_method": "Flux::OpcodeRegistry::OPCODE_CLASSES.map { |code, sym| { 'co... (live read of the installed artifact)",
+  "codes_distinct": 103,
+  "entry_count": 103,
+  "gem": "superinstance-flux-runtime",
+  "gem_version": "1.0.0",
+  "installed_path": "/home/caseydigennaro/flux-conformance-work/gems-sifrt/gems/superinstance-flux-runtime-1.0.0",
+  "kind": "target opcode table capture",
+  "ops": [
+    {
+      "code": 0,
+      "mnemonic": "Halt"
+    },
+    {
+      "code": 1,
+      "mnemonic": "Nop"
+    },
+    {
+      "code": 2,
+      "mnemonic": "Ret"
+    },
+    {
+      "code": 3,
+      "mnemonic": "Jump"
+    },
+    {
+      "code": 4,
+      "mnemonic": "JumpIf"
+    },
+    {
+      "code": 5,
+      "mnemonic": "JumpIfNot"
+    },
+    {
+      "code": 6,
+      "mnemonic": "Call"
+    },
+    {
+      "code": 7,
+      "mnemonic": "CallIndirect"
+    },
+    {
+      "code": 8,
+      "mnemonic": "Yield"
+    },
+    {
+      "code": 9,
+      "mnemonic": "Panic"
+    },
+    {
+      "code": 10,
+      "mnemonic": "Unreachable"
+    },
+    {
+      "code": 16,
+      "mnemonic": "Push"
+    },
+    {
+      "code": 17,
+      "mnemonic": "Pop"
+    },
+    {
+      "code": 18,
+      "mnemonic": "Dup"
+    },
+    {
+      "code": 19,
+      "mnemonic": "Swap"
+    },
+    {
+      "code": 32,
+      "mnemonic": "IMov"
+    },
+    {
+      "code": 33,
+      "mnemonic": "IAdd"
+    },
+    {
+      "code": 34,
+      "mnemonic": "ISub"
+    },
+    {
+      "code": 35,
+      "mnemonic": "IMul"
+    },
+    {
+      "code": 36,
+      "mnemonic": "IDiv"
+    },
+    {
+      "code": 37,
+      "mnemonic": "IMod"
+    },
+    {
+      "code": 38,
+      "mnemonic": "INeg"
+    },
+    {
+      "code": 39,
+      "mnemonic": "IAbs"
+    },
+    {
+      "code": 40,
+      "mnemonic": "IInc"
+    },
+    {
+      "code": 41,
+      "mnemonic": "IDec"
+    },
+    {
+      "code": 42,
+      "mnemonic": "IMin"
+    },
+    {
+      "code": 43,
+      "mnemonic": "IMax"
+    },
+    {
+      "code": 44,
+      "mnemonic": "IAnd"
+    },
+    {
+      "code": 45,
+      "mnemonic": "IOr"
+    },
+    {
+      "code": 46,
+      "mnemonic": "IXor"
+    },
+    {
+      "code": 47,
+      "mnemonic": "IShl"
+    },
+    {
+      "code": 48,
+      "mnemonic": "IShr"
+    },
+    {
+      "code": 49,
+      "mnemonic": "INot"
+    },
+    {
+      "code": 50,
+      "mnemonic": "ICmpEq"
+    },
+    {
+      "code": 51,
+      "mnemonic": "ICmpNe"
+    },
+    {
+      "code": 52,
+      "mnemonic": "ICmpLt"
+    },
+    {
+      "code": 53,
+      "mnemonic": "ICmpLe"
+    },
+    {
+      "code": 54,
+      "mnemonic": "ICmpGt"
+    },
+    {
+      "code": 55,
+      "mnemonic": "ICmpGe"
+    },
+    {
+      "code": 64,
+      "mnemonic": "FMov"
+    },
+    {
+      "code": 65,
+      "mnemonic": "FAdd"
+    },
+    {
+      "code": 66,
+      "mnemonic": "FSub"
+    },
+    {
+      "code": 67,
+      "mnemonic": "FMul"
+    },
+    {
+      "code": 68,
+      "mnemonic": "FDiv"
+    },
+    {
+      "code": 69,
+      "mnemonic": "FMod"
+    },
+    {
+      "code": 70,
+      "mnemonic": "FNeg"
+    },
+    {
+      "code": 71,
+      "mnemonic": "FAbs"
+    },
+    {
+      "code": 72,
+      "mnemonic": "FSqrt"
+    },
+    {
+      "code": 73,
+      "mnemonic": "FFloor"
+    },
+    {
+      "code": 74,
+      "mnemonic": "FCeil"
+    },
+    {
+      "code": 75,
+      "mnemonic": "FRound"
+    },
+    {
+      "code": 76,
+      "mnemonic": "FMin"
+    },
+    {
+      "code": 77,
+      "mnemonic": "FMax"
+    },
+    {
+      "code": 78,
+      "mnemonic": "FSin"
+    },
+    {
+      "code": 79,
+      "mnemonic": "FCos"
+    },
+    {
+      "code": 80,
+      "mnemonic": "FExp"
+    },
+    {
+      "code": 81,
+      "mnemonic": "FLog"
+    },
+    {
+      "code": 82,
+      "mnemonic": "FClamp"
+    },
+    {
+      "code": 83,
+      "mnemonic": "FLerp"
+    },
+    {
+      "code": 84,
+      "mnemonic": "FCmpEq"
+    },
+    {
+      "code": 85,
+      "mnemonic": "FCmpNe"
+    },
+    {
+      "code": 86,
+      "mnemonic": "FCmpLt"
+    },
+    {
+      "code": 87,
+      "mnemonic": "FCmpLe"
+    },
+    {
+      "code": 88,
+      "mnemonic": "FCmpGt"
+    },
+    {
+      "code": 89,
+      "mnemonic": "FCmpGe"
+    },
+    {
+      "code": 96,
+      "mnemonic": "IToF"
+    },
+    {
+      "code": 97,
+      "mnemonic": "FToI"
+    },
+    {
+      "code": 98,
+      "mnemonic": "BToI"
+    },
+    {
+      "code": 99,
+      "mnemonic": "IToB"
+    },
+    {
+      "code": 112,
+      "mnemonic": "Load8"
+    },
+    {
+      "code": 113,
+      "mnemonic": "Load16"
+    },
+    {
+      "code": 114,
+      "mnemonic": "Load32"
+    },
+    {
+      "code": 115,
+      "mnemonic": "Load64"
+    },
+    {
+      "code": 116,
+      "mnemonic": "Store8"
+    },
+    {
+      "code": 117,
+      "mnemonic": "Store16"
+    },
+    {
+      "code": 118,
+      "mnemonic": "Store32"
+    },
+    {
+      "code": 119,
+      "mnemonic": "Store64"
+    },
+    {
+      "code": 120,
+      "mnemonic": "LoadAddr"
+    },
+    {
+      "code": 121,
+      "mnemonic": "StackAlloc"
+    },
+    {
+      "code": 128,
+      "mnemonic": "ASend"
+    },
+    {
+      "code": 129,
+      "mnemonic": "ARecv"
+    },
+    {
+      "code": 130,
+      "mnemonic": "AAsk"
+    },
+    {
+      "code": 131,
+      "mnemonic": "ATell"
+    },
+    {
+      "code": 132,
+      "mnemonic": "ADelegate"
+    },
+    {
+      "code": 133,
+      "mnemonic": "ABroadcast"
+    },
+    {
+      "code": 134,
+      "mnemonic": "ASubscribe"
+    },
+    {
+      "code": 135,
+      "mnemonic": "AWait"
+    },
+    {
+      "code": 136,
+      "mnemonic": "ATrust"
+    },
+    {
+      "code": 137,
+      "mnemonic": "AVerify"
+    },
+    {
+      "code": 144,
+      "mnemonic": "Cast"
+    },
+    {
+      "code": 145,
+      "mnemonic": "SizeOf"
+    },
+    {
+      "code": 146,
+      "mnemonic": "TypeOf"
+    },
+    {
+      "code": 160,
+      "mnemonic": "BAnd"
+    },
+    {
+      "code": 161,
+      "mnemonic": "BOr"
+    },
+    {
+      "code": 162,
+      "mnemonic": "BXor"
+    },
+    {
+      "code": 163,
+      "mnemonic": "BShl"
+    },
+    {
+      "code": 164,
+      "mnemonic": "BShr"
+    },
+    {
+      "code": 165,
+      "mnemonic": "BNot"
+    },
+    {
+      "code": 176,
+      "mnemonic": "VLoad"
+    },
+    {
+      "code": 177,
+      "mnemonic": "VStore"
+    },
+    {
+      "code": 178,
+      "mnemonic": "VAdd"
+    },
+    {
+      "code": 179,
+      "mnemonic": "VMul"
+    },
+    {
+      "code": 180,
+      "mnemonic": "VDot"
+    }
+  ],
+  "profile_label": "superinstance_1_0_0",
+  "status": "as published - this is the table the artifact actually ships",
+  "target": "superinstance_flux_runtime_1_0_0"
+}
