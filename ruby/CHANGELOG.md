@@ -3,6 +3,30 @@
 All notable changes to `flux-conformance`. This project follows a plain
 newest-first log; version numbers are SemVer.
 
+## 0.1.2
+
+### Fixed
+
+- **The `flux-asm-0.1.0` adapter called APIs that version does not have**, and the
+  resulting `ArgumentError` / `NoMethodError` were recorded as if they were the
+  target's own behaviour. A verdict must never be about the adapter, so the adapter
+  now branches on `Flux::ISA_PROFILES` (0.2.0 takes `isa:`, the published 0.1.0 takes
+  no arguments) and reads only the state fields a version actually exposes.
+
+  With the adapter fixed, the evidence for flux-asm 0.1.0 changed and got **worse for
+  the target**, which is the point of shipping the correction:
+
+  - `refusal`: was `ArgumentError` noise; is now **16 of 16 unimplemented Format G
+    slots (`0xD0-0xDF`) execute without any error** - silent acceptance, the exact
+    failure mode the ruling forbids.
+  - `fixtures`: was FAIL with an adapter error; is now **PASS** - its own VM computes
+    `gp[0] = 10` for the harm bytes, witnessing the dialect split.
+  - `decode`: now runs, and reports **40 of 40** canonical instructions decoding to a
+    different opcode (`00` HALT -> NOP, `01` NOP -> IAdd, ...).
+
+  Receipts regenerated at 0.1.2; verdict for the target is unchanged (`FAIL`) but its
+  evidence is now about the target. 0.1.0 and 0.1.1 are not yanked.
+
 ## 0.1.1
 
 ### Fixed

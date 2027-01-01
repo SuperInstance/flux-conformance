@@ -59,8 +59,13 @@ module FluxConformance
           isa = profile.to_sym
           table_check = capture && table.equal_table?(capture)
 
+          # 0.2.0 takes isa:; the published 0.1.0 predates profiles and its
+          # constructors take NO arguments. Passing a kwarg to 0.1.0 raised
+          # ArgumentError, which the checks then recorded as if it were the
+          # target's own behaviour - a verdict must never be about the adapter.
+          multi = ::Flux.const_defined?(:ISA_PROFILES)
           vm = lambda do |bytes|
-            obj = ::Flux::VM.new(isa: isa)
+            obj = multi ? ::Flux::VM.new(isa: isa) : ::Flux::VM.new
             obj.load(bytes)
             begin
               obj.run
@@ -71,13 +76,13 @@ module FluxConformance
           end
 
           dis = lambda do |bytes|
-            out = ::Flux::Disassembler.new(isa: isa).disassemble(bytes)
+            out = (multi ? ::Flux::Disassembler.new(isa: isa) : ::Flux::Disassembler.new).disassemble(bytes)
             line = out.is_a?(Array) ? out.first.to_s : out.to_s
             { mnemonic: Targets.mnemonic_from_line(line) }
           end
 
           asm = lambda do |source|
-            out = ::Flux::Assembler.new(isa: isa).assemble(source)
+            out = (multi ? ::Flux::Assembler.new(isa: isa) : ::Flux::Assembler.new).assemble(source)
             out.is_a?(Array) ? out.first : out
           end
 
@@ -130,14 +135,23 @@ module FluxConformance
           nil
         end
 
+        # Read only what this version actually exposes. 0.2.0 has flag_zero /
+        # flag_sign; the published 0.1.0 has neither, and calling them raised
+        # NoMethodError inside the adapter, which then looked like the target's own
+        # error. Absent fields are omitted, and Goldens.compare records the coverage
+        # it achieved rather than pretending to have checked them.
         def state_from_fa(obj, error: nil)
+          gp = obj.respond_to?(:gp) ? obj.gp.to_a : []
+          flags = {}
+          flags['zero'] = obj.flag_zero if obj.respond_to?(:flag_zero)
+          flags['sign'] = obj.flag_sign if obj.respond_to?(:flag_sign)
           {
-            'gp' => obj.gp.to_a,
-            'fp' => (obj.fp.to_a rescue []),
-            'flags' => { 'zero' => obj.flag_zero, 'sign' => obj.flag_sign },
-            'halted' => obj.halted?,
-            'pc' => obj.pc,
-            'sp' => obj.gp.to_a[11],
+            'gp' => gp,
+            'fp' => (obj.respond_to?(:fp) ? obj.fp.to_a : []),
+            'flags' => flags,
+            'halted' => obj.respond_to?(:halted?) ? obj.halted? : nil,
+            'pc' => obj.respond_to?(:pc) ? obj.pc : nil,
+            'sp' => gp[11],
             'cycles' => nil,
             'error' => error
           }

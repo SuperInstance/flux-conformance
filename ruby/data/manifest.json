@@ -59,11 +59,11 @@
       "source": "scripts/cross_validate_goldens.rb: the arbiter VM re-derives every committed golden"
     },
     {
-      "bytes": 23203,
+      "bytes": 23471,
       "generator": "scripts/make_verdicts.rb",
       "path": "receipts/verdicts.json",
       "role": "verdict-receipt",
-      "sha256": "52fc8173532eff08114f015f69059835bdf85b5478ef1da21a588f095273ec31",
+      "sha256": "959ef82267be57bf8a373ee62bdef14adfe3cc353dc443269fb78fee66fc294f",
       "source": "live conformance runs for every target available on the build box"
     },
     {
@@ -136,7 +136,7 @@
       "source": "installed superinstance-flux-runtime 1.0.0, Flux::OpcodeRegistry::OPCODE_CLASSES"
     }
   ],
-  "gem_version": "0.1.1",
+  "gem_version": "0.1.2",
   "kind": "flux-conformance data manifest",
   "upstream_pins": {
     "ecosystem agreement": "the three table dumps carry the same sha256 the flux-asm 0.2.0 lane pinned, so both gems regenerate from one definition of the truth",
